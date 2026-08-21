@@ -1,0 +1,33 @@
+{
+  "name": "animated-text",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated French motion graphics video generator using Remotion, WhisperX, and Gemini Vertex AI TTS",
+  "bin": {
+    "autovideo": "src/index.ts"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "tsx src/index.ts --topic \"Demo\" --output dist/demo.mp4",
+    "cli": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.17.1",
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2",
+    "vite": "^5.4.0"
+  }
+}

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Runtime generated assets
+assets/audio.wav
+assets/word_timing.json
+
+# Rendered output
+dist/*.mp4
+dist/*.webm
+out/
+build/
+
+# Remotion cache
+.cache/
+
+# Environment
+.env.local
+.env
+
+# OS
+.DS_Store
+Thumbs.db

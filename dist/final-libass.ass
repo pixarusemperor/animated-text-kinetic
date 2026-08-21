@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,DejaVu Serif,64,&H0000D6FF&,&H00B8A894&,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,5,80,80,80,1
+Style: Title,DejaVu Serif,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,8,80,80,160,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,00:00:00.00,00:00:04.00,Title,,0,0,0,,{\fad(300,300)}Le Futur de l'IA\N{\fs44\c&H00B8A894&}Une Révolution à Embrasser
+Dialogue: 1,00:00:10.00,00:00:13.40,Title,,0,0,0,,{\fad(300,300)}L'IA : Une Réalité Incontournable
+Dialogue: 1,00:00:13.50,00:00:17.50,Title,,0,0,0,,{\fad(300,300)}La Révolution de l'IA est Là
+Dialogue: 1,00:00:35.00,00:00:39.00,Title,,0,0,0,,{\fad(300,300)}La Plus Grande Opportunité ?
+Dialogue: 1,00:00:46.00,00:00:50.00,Title,,0,0,0,,{\fad(300,300)}IA : Augmenter, Pas Remplacer
+Dialogue: 1,00:00:67.00,00:00:70.90,Title,,0,0,0,,{\fad(300,300)}Agissez Maintenant !
+Dialogue: 0,00:00:00.00,00:00:07.62,Main,,0,0,0,,{\fad(200,200)}{\k88}Imaginez {\k14}un {\k30}monde {\k24}où {\k14}les {\k38}machines {\k24}ne {\k14}se {\k46}contentent {\k22}plus {\k20}d {\k90}'exécuter, {\k14}mais {\k94}apprennent, {\k28}créent {\k20}et {\k48}inovent {\k8}à {\k12}une {\k34}vitesse {\k80}fulgurante.
+Dialogue: 0,00:00:08.10,00:00:10.04,Main,,0,0,0,,{\fad(200,200)}{\k24}Ce {\k28}monde {\k32}n {\k8}'est {\k20}plus {\k18}de {\k12}la {\k18}science {\k34}-fiction,
+Dialogue: 0,00:00:10.48,00:00:14.60,Main,,0,0,0,,{\fad(200,200)}{\k16}il {\k12}est {\k56}là, {\k74}maintenant, {\k6}et {\k10}il {\k12}est {\k60}propulsé {\k18}par {\k24}l {\k46}'intelligence {\k78}artificielle.
+Dialogue: 0,00:00:15.08,00:00:20.52,Main,,0,0,0,,{\fad(200,200)}{\k30}L {\k8}'IA {\k22}n {\k8}'est {\k16}pas {\k12}qu {\k10}'une {\k94}technologie, {\k8}c {\k4}'est {\k18}une {\k64}révolution {\k26}qui {\k74}redéfinit {\k26}chaque {\k40}aspect {\k18}de {\k14}notre {\k52}existence,
+Dialogue: 0,00:00:20.96,00:00:24.06,Main,,0,0,0,,{\fad(200,200)}{\k18}de {\k12}la {\k52}médecine {\k12}aux {\k46}affaires {\k40}en {\k40}passant {\k16}par {\k14}notre {\k60}quotidien.
+Dialogue: 0,00:00:24.58,00:00:32.88,Main,,0,0,0,,{\fad(200,200)}{\k16}Elle {\k62}transforme {\k10}nos {\k96}industries, {\k12}nos {\k44}emplois {\k32}et {\k26}même {\k20}la {\k38}façon {\k18}dont {\k12}nous {\k40}pensons. {\k118}Pourtant, {\k30}beaucoup {\k30}voient {\k10}l {\k10}'IA {\k28}avec {\k86}appréhension, {\k28}comme {\k12}une {\k52}menace.
+Dialogue: 0,00:00:33.38,00:00:41.84,Main,,0,0,0,,{\fad(200,200)}{\k18}Mais {\k18}si {\k12}je {\k12}vous {\k36}disais {\k12}que {\k12}c {\k8}'est {\k10}en {\k48}réalité {\k24}la {\k22}plus {\k34}grande {\k70}opportunité {\k16}de {\k16}notre {\k60}génération {\k54}? {\k14}Une {\k34}chance {\k60}inouïe {\k12}de {\k46}débloquer {\k16}un {\k56}potentiel {\k48}humain {\k26}sans {\k52}précédent.
+Dialogue: 0,00:00:42.26,00:00:46.18,Main,,0,0,0,,{\fad(200,200)}{\k32}L {\k12}'IA {\k18}n {\k8}'est {\k18}pas {\k16}là {\k20}pour {\k12}nous {\k82}remplacer, {\k18}mais {\k20}pour {\k64}augmenter {\k12}nos {\k60}capacités.
+Dialogue: 0,00:00:46.64,00:00:60.12,Main,,0,0,0,,{\fad(200,200)}{\k22}Elle {\k36}libère {\k18}notre {\k36}temps {\k16}des {\k28}tâches {\k100}répétitives, {\k14}nous {\k52}permettons {\k14}de {\k10}nous {\k52}concentrer {\k20}sur {\k16}la {\k112}créativité, {\k12}l {\k50}'innovation {\k28}et {\k16}la {\k56}résolution {\k24}de {\k28}problèmes {\k54}complexes. {\k46}C {\k30}'est {\k8}le {\k36}début {\k16}d {\k12}'une {\k30}ère {\k16}où {\k14}l {\k58}'intelligence {\k56}humaine {\k16}et {\k82}artificielle {\k62}fusionnent {\k14}pour {\k12}le {\k26}meilleur.
+Dialogue: 0,00:00:60.76,00:00:63.70,Main,,0,0,0,,{\fad(200,200)}{\k20}Le {\k30}futur {\k22}de {\k14}l {\k12}'IA {\k24}n {\k14}'attend {\k60}pas, {\k14}il {\k14}est {\k14}temps {\k12}de {\k44}comprendre,
+Dialogue: 0,00:00:64.18,00:00:66.86,Main,,0,0,0,,{\fad(200,200)}{\k4}d {\k50}'embrasser {\k26}et {\k14}de {\k52}sculpter {\k16}ce {\k30}nouveau {\k36}monde {\k40}ensemble.
+Dialogue: 0,00:00:67.44,00:00:70.14,Main,,0,0,0,,{\fad(200,200)}{\k22}Êtes {\k10}-vous {\k30}prêts {\k10}à {\k14}faire {\k28}partie {\k16}de {\k18}cette {\k64}incroyable {\k50}aventure {\k8}?

@@ -1,0 +1,1234 @@
+{
+  "topic": "Le Futur de l'IA",
+  "title": "Révolution IA : Votre Futur Commence MAINTENANT !",
+  "language": "fr",
+  "script": "Imaginez un monde où les machines ne se contentent plus d'exécuter, mais apprennent, créent et innovent à une vitesse fulgurante. Ce monde n'est plus de la science-fiction. Il est là, maintenant, et il est propulsé par l'Intelligence Artificielle. L'IA n'est pas qu'une technologie, c'est une révolution qui redéfinit chaque aspect de notre existence, de la médecine aux affaires, en passant par notre quotidien. Elle transforme nos industries, nos emplois et même la façon dont nous pensons. Pourtant, beaucoup voient l'IA avec appréhension, comme une menace. Mais si je vous disais que c'est en réalité la plus grande opportunité de notre génération ? Une chance inouïe de débloquer un potentiel humain sans précédent ! L'IA n'est pas là pour nous remplacer, mais pour augmenter nos capacités. Elle libère notre temps des tâches répétitives, nous permettant de nous concentrer sur la créativité, l'innovation et la résolution de problèmes complexes. C'est le début d'une ère où l'intelligence humaine et artificielle fusionnent pour le meilleur. Le futur de l'IA n'attend pas. Il est temps de comprendre, d'embrasser et de sculpter ce nouveau monde ensemble. Êtes-vous prêt à faire partie de cette incroyable aventure ?",
+  "sections": [
+    {
+      "id": "section_1",
+      "order": 1,
+      "label": "Introduction à la Révolution IA",
+      "text": "Imaginez un monde où les machines ne se contentent plus d'exécuter, mais apprennent, créent et innovent à une vitesse fulgurante. Ce monde n'est plus de la science-fiction. Il est là, maintenant, et il est propulsé par l'Intelligence Artificielle.",
+      "visualTriggers": []
+    },
+    {
+      "id": "section_2",
+      "order": 2,
+      "label": "L'Impact Global de l'IA",
+      "text": "L'IA n'est pas qu'une technologie, c'est une révolution qui redéfinit chaque aspect de notre existence, de la médecine aux affaires, en passant par notre quotidien. Elle transforme nos industries, nos emplois et même la façon dont nous pensons.",
+      "visualTriggers": []
+    },
+    {
+      "id": "section_3",
+      "order": 3,
+      "label": "L'Opportunité Unique de l'IA",
+      "text": "Pourtant, beaucoup voient l'IA avec appréhension, comme une menace. Mais si je vous disais que c'est en réalité la plus grande opportunité de notre génération ? Une chance inouïe de débloquer un potentiel humain sans précédent !",
+      "visualTriggers": []
+    },
+    {
+      "id": "section_4",
+      "order": 4,
+      "label": "IA et Potentiel Humain",
+      "text": "L'IA n'est pas là pour nous remplacer, mais pour augmenter nos capacités. Elle libère notre temps des tâches répétitives, nous permettant de nous concentrer sur la créativité, l'innovation et la résolution de problèmes complexes. C'est le début d'une ère où l'intelligence humaine et artificielle fusionnent pour le meilleur.",
+      "visualTriggers": []
+    },
+    {
+      "id": "section_5",
+      "order": 5,
+      "label": "Embrasser le Futur",
+      "text": "Le futur de l'IA n'attend pas. Il est temps de comprendre, d'embrasser et de sculpter ce nouveau monde ensemble. Êtes-vous prêt à faire partie de cette incroyable aventure ?",
+      "visualTriggers": []
+    }
+  ],
+  "audioPath": "/home/stevenjossu/vsl-factory/animated-text/assets/audio.wav",
+  "wordTimings": [
+    {
+      "word": "Imaginez",
+      "startMs": 0,
+      "endMs": 880
+    },
+    {
+      "word": "un",
+      "startMs": 880,
+      "endMs": 1020
+    },
+    {
+      "word": "monde",
+      "startMs": 1020,
+      "endMs": 1320
+    },
+    {
+      "word": "où",
+      "startMs": 1320,
+      "endMs": 1560
+    },
+    {
+      "word": "les",
+      "startMs": 1560,
+      "endMs": 1700
+    },
+    {
+      "word": "machines",
+      "startMs": 1700,
+      "endMs": 2080
+    },
+    {
+      "word": "ne",
+      "startMs": 2080,
+      "endMs": 2320
+    },
+    {
+      "word": "se",
+      "startMs": 2320,
+      "endMs": 2460
+    },
+    {
+      "word": "contentent",
+      "startMs": 2460,
+      "endMs": 2920
+    },
+    {
+      "word": "plus",
+      "startMs": 2920,
+      "endMs": 3140
+    },
+    {
+      "word": "d",
+      "startMs": 3140,
+      "endMs": 3340
+    },
+    {
+      "word": "'exécuter,",
+      "startMs": 3340,
+      "endMs": 3980
+    },
+    {
+      "word": "mais",
+      "startMs": 4240,
+      "endMs": 4380
+    },
+    {
+      "word": "apprennent,",
+      "startMs": 4380,
+      "endMs": 5060
+    },
+    {
+      "word": "créent",
+      "startMs": 5320,
+      "endMs": 5600
+    },
+    {
+      "word": "et",
+      "startMs": 5600,
+      "endMs": 5800
+    },
+    {
+      "word": "inovent",
+      "startMs": 5800,
+      "endMs": 6280
+    },
+    {
+      "word": "à",
+      "startMs": 6280,
+      "endMs": 6360
+    },
+    {
+      "word": "une",
+      "startMs": 6360,
+      "endMs": 6480
+    },
+    {
+      "word": "vitesse",
+      "startMs": 6480,
+      "endMs": 6820
+    },
+    {
+      "word": "fulgurante.",
+      "startMs": 6820,
+      "endMs": 7620
+    },
+    {
+      "word": "Ce",
+      "startMs": 8100,
+      "endMs": 8340
+    },
+    {
+      "word": "monde",
+      "startMs": 8340,
+      "endMs": 8620
+    },
+    {
+      "word": "n",
+      "startMs": 8620,
+      "endMs": 8940
+    },
+    {
+      "word": "'est",
+      "startMs": 8940,
+      "endMs": 9020
+    },
+    {
+      "word": "plus",
+      "startMs": 9020,
+      "endMs": 9220
+    },
+    {
+      "word": "de",
+      "startMs": 9220,
+      "endMs": 9400
+    },
+    {
+      "word": "la",
+      "startMs": 9400,
+      "endMs": 9520
+    },
+    {
+      "word": "science",
+      "startMs": 9520,
+      "endMs": 9700
+    },
+    {
+      "word": "-fiction,",
+      "startMs": 9700,
+      "endMs": 10040
+    },
+    {
+      "word": "il",
+      "startMs": 10480,
+      "endMs": 10640
+    },
+    {
+      "word": "est",
+      "startMs": 10640,
+      "endMs": 10760
+    },
+    {
+      "word": "là,",
+      "startMs": 10760,
+      "endMs": 10980
+    },
+    {
+      "word": "maintenant,",
+      "startMs": 11320,
+      "endMs": 11680
+    },
+    {
+      "word": "et",
+      "startMs": 12060,
+      "endMs": 12120
+    },
+    {
+      "word": "il",
+      "startMs": 12120,
+      "endMs": 12220
+    },
+    {
+      "word": "est",
+      "startMs": 12220,
+      "endMs": 12340
+    },
+    {
+      "word": "propulsé",
+      "startMs": 12340,
+      "endMs": 12940
+    },
+    {
+      "word": "par",
+      "startMs": 12940,
+      "endMs": 13120
+    },
+    {
+      "word": "l",
+      "startMs": 13120,
+      "endMs": 13360
+    },
+    {
+      "word": "'intelligence",
+      "startMs": 13360,
+      "endMs": 13820
+    },
+    {
+      "word": "artificielle.",
+      "startMs": 13820,
+      "endMs": 14600
+    },
+    {
+      "word": "L",
+      "startMs": 15080,
+      "endMs": 15380
+    },
+    {
+      "word": "'IA",
+      "startMs": 15380,
+      "endMs": 15460
+    },
+    {
+      "word": "n",
+      "startMs": 15460,
+      "endMs": 15680
+    },
+    {
+      "word": "'est",
+      "startMs": 15680,
+      "endMs": 15760
+    },
+    {
+      "word": "pas",
+      "startMs": 15760,
+      "endMs": 15920
+    },
+    {
+      "word": "qu",
+      "startMs": 15920,
+      "endMs": 16040
+    },
+    {
+      "word": "'une",
+      "startMs": 16040,
+      "endMs": 16140
+    },
+    {
+      "word": "technologie,",
+      "startMs": 16140,
+      "endMs": 16720
+    },
+    {
+      "word": "c",
+      "startMs": 17080,
+      "endMs": 17160
+    },
+    {
+      "word": "'est",
+      "startMs": 17160,
+      "endMs": 17200
+    },
+    {
+      "word": "une",
+      "startMs": 17200,
+      "endMs": 17380
+    },
+    {
+      "word": "révolution",
+      "startMs": 17380,
+      "endMs": 18020
+    },
+    {
+      "word": "qui",
+      "startMs": 18020,
+      "endMs": 18280
+    },
+    {
+      "word": "redéfinit",
+      "startMs": 18280,
+      "endMs": 19020
+    },
+    {
+      "word": "chaque",
+      "startMs": 19020,
+      "endMs": 19280
+    },
+    {
+      "word": "aspect",
+      "startMs": 19280,
+      "endMs": 19680
+    },
+    {
+      "word": "de",
+      "startMs": 19680,
+      "endMs": 19860
+    },
+    {
+      "word": "notre",
+      "startMs": 19860,
+      "endMs": 20000
+    },
+    {
+      "word": "existence,",
+      "startMs": 20000,
+      "endMs": 20520
+    },
+    {
+      "word": "de",
+      "startMs": 20960,
+      "endMs": 21140
+    },
+    {
+      "word": "la",
+      "startMs": 21140,
+      "endMs": 21260
+    },
+    {
+      "word": "médecine",
+      "startMs": 21260,
+      "endMs": 21780
+    },
+    {
+      "word": "aux",
+      "startMs": 21780,
+      "endMs": 21900
+    },
+    {
+      "word": "affaires",
+      "startMs": 21900,
+      "endMs": 22360
+    },
+    {
+      "word": "en",
+      "startMs": 22360,
+      "endMs": 22760
+    },
+    {
+      "word": "passant",
+      "startMs": 22760,
+      "endMs": 23160
+    },
+    {
+      "word": "par",
+      "startMs": 23160,
+      "endMs": 23320
+    },
+    {
+      "word": "notre",
+      "startMs": 23320,
+      "endMs": 23460
+    },
+    {
+      "word": "quotidien.",
+      "startMs": 23460,
+      "endMs": 24060
+    },
+    {
+      "word": "Elle",
+      "startMs": 24580,
+      "endMs": 24740
+    },
+    {
+      "word": "transforme",
+      "startMs": 24740,
+      "endMs": 25360
+    },
+    {
+      "word": "nos",
+      "startMs": 25360,
+      "endMs": 25460
+    },
+    {
+      "word": "industries,",
+      "startMs": 25460,
+      "endMs": 26020
+    },
+    {
+      "word": "nos",
+      "startMs": 26420,
+      "endMs": 26540
+    },
+    {
+      "word": "emplois",
+      "startMs": 26540,
+      "endMs": 26980
+    },
+    {
+      "word": "et",
+      "startMs": 26980,
+      "endMs": 27300
+    },
+    {
+      "word": "même",
+      "startMs": 27300,
+      "endMs": 27560
+    },
+    {
+      "word": "la",
+      "startMs": 27560,
+      "endMs": 27760
+    },
+    {
+      "word": "façon",
+      "startMs": 27760,
+      "endMs": 28140
+    },
+    {
+      "word": "dont",
+      "startMs": 28140,
+      "endMs": 28320
+    },
+    {
+      "word": "nous",
+      "startMs": 28320,
+      "endMs": 28440
+    },
+    {
+      "word": "pensons.",
+      "startMs": 28440,
+      "endMs": 28840
+    },
+    {
+      "word": "Pourtant,",
+      "startMs": 28840,
+      "endMs": 29800
+    },
+    {
+      "word": "beaucoup",
+      "startMs": 30020,
+      "endMs": 30320
+    },
+    {
+      "word": "voient",
+      "startMs": 30320,
+      "endMs": 30620
+    },
+    {
+      "word": "l",
+      "startMs": 30620,
+      "endMs": 30720
+    },
+    {
+      "word": "'IA",
+      "startMs": 30720,
+      "endMs": 30820
+    },
+    {
+      "word": "avec",
+      "startMs": 30820,
+      "endMs": 31100
+    },
+    {
+      "word": "appréhension,",
+      "startMs": 31100,
+      "endMs": 31720
+    },
+    {
+      "word": "comme",
+      "startMs": 31960,
+      "endMs": 32240
+    },
+    {
+      "word": "une",
+      "startMs": 32240,
+      "endMs": 32360
+    },
+    {
+      "word": "menace.",
+      "startMs": 32360,
+      "endMs": 32880
+    },
+    {
+      "word": "Mais",
+      "startMs": 33380,
+      "endMs": 33560
+    },
+    {
+      "word": "si",
+      "startMs": 33560,
+      "endMs": 33740
+    },
+    {
+      "word": "je",
+      "startMs": 33740,
+      "endMs": 33860
+    },
+    {
+      "word": "vous",
+      "startMs": 33860,
+      "endMs": 33980
+    },
+    {
+      "word": "disais",
+      "startMs": 33980,
+      "endMs": 34340
+    },
+    {
+      "word": "que",
+      "startMs": 34340,
+      "endMs": 34460
+    },
+    {
+      "word": "c",
+      "startMs": 34460,
+      "endMs": 34580
+    },
+    {
+      "word": "'est",
+      "startMs": 34580,
+      "endMs": 34660
+    },
+    {
+      "word": "en",
+      "startMs": 34660,
+      "endMs": 34760
+    },
+    {
+      "word": "réalité",
+      "startMs": 34760,
+      "endMs": 35240
+    },
+    {
+      "word": "la",
+      "startMs": 35240,
+      "endMs": 35480
+    },
+    {
+      "word": "plus",
+      "startMs": 35480,
+      "endMs": 35700
+    },
+    {
+      "word": "grande",
+      "startMs": 35700,
+      "endMs": 36040
+    },
+    {
+      "word": "opportunité",
+      "startMs": 36040,
+      "endMs": 36740
+    },
+    {
+      "word": "de",
+      "startMs": 36740,
+      "endMs": 36900
+    },
+    {
+      "word": "notre",
+      "startMs": 36900,
+      "endMs": 37060
+    },
+    {
+      "word": "génération",
+      "startMs": 37060,
+      "endMs": 37660
+    },
+    {
+      "word": "?",
+      "startMs": 37660,
+      "endMs": 38200
+    },
+    {
+      "word": "Une",
+      "startMs": 38200,
+      "endMs": 38340
+    },
+    {
+      "word": "chance",
+      "startMs": 38340,
+      "endMs": 38680
+    },
+    {
+      "word": "inouïe",
+      "startMs": 38680,
+      "endMs": 39280
+    },
+    {
+      "word": "de",
+      "startMs": 39280,
+      "endMs": 39400
+    },
+    {
+      "word": "débloquer",
+      "startMs": 39400,
+      "endMs": 39860
+    },
+    {
+      "word": "un",
+      "startMs": 39860,
+      "endMs": 40020
+    },
+    {
+      "word": "potentiel",
+      "startMs": 40020,
+      "endMs": 40580
+    },
+    {
+      "word": "humain",
+      "startMs": 40580,
+      "endMs": 41060
+    },
+    {
+      "word": "sans",
+      "startMs": 41060,
+      "endMs": 41320
+    },
+    {
+      "word": "précédent.",
+      "startMs": 41320,
+      "endMs": 41840
+    },
+    {
+      "word": "L",
+      "startMs": 42260,
+      "endMs": 42580
+    },
+    {
+      "word": "'IA",
+      "startMs": 42580,
+      "endMs": 42700
+    },
+    {
+      "word": "n",
+      "startMs": 42700,
+      "endMs": 42880
+    },
+    {
+      "word": "'est",
+      "startMs": 42880,
+      "endMs": 42960
+    },
+    {
+      "word": "pas",
+      "startMs": 42960,
+      "endMs": 43140
+    },
+    {
+      "word": "là",
+      "startMs": 43140,
+      "endMs": 43300
+    },
+    {
+      "word": "pour",
+      "startMs": 43300,
+      "endMs": 43500
+    },
+    {
+      "word": "nous",
+      "startMs": 43500,
+      "endMs": 43620
+    },
+    {
+      "word": "remplacer,",
+      "startMs": 43620,
+      "endMs": 44120
+    },
+    {
+      "word": "mais",
+      "startMs": 44440,
+      "endMs": 44620
+    },
+    {
+      "word": "pour",
+      "startMs": 44620,
+      "endMs": 44820
+    },
+    {
+      "word": "augmenter",
+      "startMs": 44820,
+      "endMs": 45460
+    },
+    {
+      "word": "nos",
+      "startMs": 45460,
+      "endMs": 45580
+    },
+    {
+      "word": "capacités.",
+      "startMs": 45580,
+      "endMs": 46180
+    },
+    {
+      "word": "Elle",
+      "startMs": 46640,
+      "endMs": 46860
+    },
+    {
+      "word": "libère",
+      "startMs": 46860,
+      "endMs": 47220
+    },
+    {
+      "word": "notre",
+      "startMs": 47220,
+      "endMs": 47400
+    },
+    {
+      "word": "temps",
+      "startMs": 47400,
+      "endMs": 47760
+    },
+    {
+      "word": "des",
+      "startMs": 47760,
+      "endMs": 47920
+    },
+    {
+      "word": "tâches",
+      "startMs": 47920,
+      "endMs": 48200
+    },
+    {
+      "word": "répétitives,",
+      "startMs": 48200,
+      "endMs": 48840
+    },
+    {
+      "word": "nous",
+      "startMs": 49200,
+      "endMs": 49340
+    },
+    {
+      "word": "permettons",
+      "startMs": 49340,
+      "endMs": 49860
+    },
+    {
+      "word": "de",
+      "startMs": 49860,
+      "endMs": 50000
+    },
+    {
+      "word": "nous",
+      "startMs": 50000,
+      "endMs": 50100
+    },
+    {
+      "word": "concentrer",
+      "startMs": 50100,
+      "endMs": 50620
+    },
+    {
+      "word": "sur",
+      "startMs": 50620,
+      "endMs": 50820
+    },
+    {
+      "word": "la",
+      "startMs": 50820,
+      "endMs": 50980
+    },
+    {
+      "word": "créativité,",
+      "startMs": 50980,
+      "endMs": 51760
+    },
+    {
+      "word": "l",
+      "startMs": 52100,
+      "endMs": 52220
+    },
+    {
+      "word": "'innovation",
+      "startMs": 52220,
+      "endMs": 52720
+    },
+    {
+      "word": "et",
+      "startMs": 52720,
+      "endMs": 53000
+    },
+    {
+      "word": "la",
+      "startMs": 53000,
+      "endMs": 53160
+    },
+    {
+      "word": "résolution",
+      "startMs": 53160,
+      "endMs": 53720
+    },
+    {
+      "word": "de",
+      "startMs": 53720,
+      "endMs": 53960
+    },
+    {
+      "word": "problèmes",
+      "startMs": 53960,
+      "endMs": 54240
+    },
+    {
+      "word": "complexes.",
+      "startMs": 54240,
+      "endMs": 54780
+    },
+    {
+      "word": "C",
+      "startMs": 54780,
+      "endMs": 55240
+    },
+    {
+      "word": "'est",
+      "startMs": 55240,
+      "endMs": 55540
+    },
+    {
+      "word": "le",
+      "startMs": 55540,
+      "endMs": 55620
+    },
+    {
+      "word": "début",
+      "startMs": 55620,
+      "endMs": 55980
+    },
+    {
+      "word": "d",
+      "startMs": 55980,
+      "endMs": 56140
+    },
+    {
+      "word": "'une",
+      "startMs": 56140,
+      "endMs": 56260
+    },
+    {
+      "word": "ère",
+      "startMs": 56260,
+      "endMs": 56560
+    },
+    {
+      "word": "où",
+      "startMs": 56560,
+      "endMs": 56720
+    },
+    {
+      "word": "l",
+      "startMs": 56720,
+      "endMs": 56860
+    },
+    {
+      "word": "'intelligence",
+      "startMs": 56860,
+      "endMs": 57440
+    },
+    {
+      "word": "humaine",
+      "startMs": 57440,
+      "endMs": 58000
+    },
+    {
+      "word": "et",
+      "startMs": 58000,
+      "endMs": 58160
+    },
+    {
+      "word": "artificielle",
+      "startMs": 58160,
+      "endMs": 58980
+    },
+    {
+      "word": "fusionnent",
+      "startMs": 58980,
+      "endMs": 59600
+    },
+    {
+      "word": "pour",
+      "startMs": 59600,
+      "endMs": 59740
+    },
+    {
+      "word": "le",
+      "startMs": 59740,
+      "endMs": 59860
+    },
+    {
+      "word": "meilleur.",
+      "startMs": 59860,
+      "endMs": 60120
+    },
+    {
+      "word": "Le",
+      "startMs": 60760,
+      "endMs": 60960
+    },
+    {
+      "word": "futur",
+      "startMs": 60960,
+      "endMs": 61260
+    },
+    {
+      "word": "de",
+      "startMs": 61260,
+      "endMs": 61480
+    },
+    {
+      "word": "l",
+      "startMs": 61480,
+      "endMs": 61620
+    },
+    {
+      "word": "'IA",
+      "startMs": 61620,
+      "endMs": 61740
+    },
+    {
+      "word": "n",
+      "startMs": 61740,
+      "endMs": 61980
+    },
+    {
+      "word": "'attend",
+      "startMs": 61980,
+      "endMs": 62120
+    },
+    {
+      "word": "pas,",
+      "startMs": 62120,
+      "endMs": 62380
+    },
+    {
+      "word": "il",
+      "startMs": 62720,
+      "endMs": 62860
+    },
+    {
+      "word": "est",
+      "startMs": 62860,
+      "endMs": 63000
+    },
+    {
+      "word": "temps",
+      "startMs": 63000,
+      "endMs": 63140
+    },
+    {
+      "word": "de",
+      "startMs": 63140,
+      "endMs": 63260
+    },
+    {
+      "word": "comprendre,",
+      "startMs": 63260,
+      "endMs": 63700
+    },
+    {
+      "word": "d",
+      "startMs": 64180,
+      "endMs": 64220
+    },
+    {
+      "word": "'embrasser",
+      "startMs": 64220,
+      "endMs": 64720
+    },
+    {
+      "word": "et",
+      "startMs": 64720,
+      "endMs": 64980
+    },
+    {
+      "word": "de",
+      "startMs": 64980,
+      "endMs": 65120
+    },
+    {
+      "word": "sculpter",
+      "startMs": 65120,
+      "endMs": 65640
+    },
+    {
+      "word": "ce",
+      "startMs": 65640,
+      "endMs": 65800
+    },
+    {
+      "word": "nouveau",
+      "startMs": 65800,
+      "endMs": 66100
+    },
+    {
+      "word": "monde",
+      "startMs": 66100,
+      "endMs": 66460
+    },
+    {
+      "word": "ensemble.",
+      "startMs": 66460,
+      "endMs": 66860
+    },
+    {
+      "word": "Êtes",
+      "startMs": 67440,
+      "endMs": 67660
+    },
+    {
+      "word": "-vous",
+      "startMs": 67660,
+      "endMs": 67760
+    },
+    {
+      "word": "prêts",
+      "startMs": 67760,
+      "endMs": 68060
+    },
+    {
+      "word": "à",
+      "startMs": 68060,
+      "endMs": 68160
+    },
+    {
+      "word": "faire",
+      "startMs": 68160,
+      "endMs": 68300
+    },
+    {
+      "word": "partie",
+      "startMs": 68300,
+      "endMs": 68580
+    },
+    {
+      "word": "de",
+      "startMs": 68580,
+      "endMs": 68740
+    },
+    {
+      "word": "cette",
+      "startMs": 68740,
+      "endMs": 68920
+    },
+    {
+      "word": "incroyable",
+      "startMs": 68920,
+      "endMs": 69560
+    },
+    {
+      "word": "aventure",
+      "startMs": 69560,
+      "endMs": 70060
+    },
+    {
+      "word": "?",
+      "startMs": 70060,
+      "endMs": 70140
+    }
+  ],
+  "visualTriggers": [
+    {
+      "timestampMs": 0,
+      "type": "card_title",
+      "data": {
+        "title": "Le Futur de l'IA",
+        "subtitle": "Une Révolution à Embrasser"
+      }
+    },
+    {
+      "timestampMs": 1000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/future_world.png",
+        "title": "Monde futuriste, machines créatives"
+      }
+    },
+    {
+      "timestampMs": 7000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/scifi_reality.png",
+        "title": "De la science-fiction à la réalité"
+      }
+    },
+    {
+      "timestampMs": 10000,
+      "type": "card_title",
+      "data": {
+        "title": "L'IA : Une Réalité Incontournable"
+      }
+    },
+    {
+      "timestampMs": 11500,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/ai_brain_circuits.png",
+        "title": "Cerveau stylisé avec circuits IA"
+      }
+    },
+    {
+      "timestampMs": 13500,
+      "type": "card_title",
+      "data": {
+        "title": "La Révolution de l'IA est Là"
+      }
+    },
+    {
+      "timestampMs": 15000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/sectors_connected_ai.png",
+        "title": "Impact de l'IA sur santé, finance, vie quotidienne"
+      }
+    },
+    {
+      "timestampMs": 25000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/gears_to_circuits.png",
+        "title": "Transformation industrielle par l'IA"
+      }
+    },
+    {
+      "timestampMs": 30000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/person_worried_ai.png",
+        "title": "Appréhension face à l'IA"
+      }
+    },
+    {
+      "timestampMs": 35000,
+      "type": "card_title",
+      "data": {
+        "title": "La Plus Grande Opportunité ?"
+      }
+    },
+    {
+      "timestampMs": 38000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/opportunity_light.png",
+        "title": "Main tendue vers l'opportunité"
+      }
+    },
+    {
+      "timestampMs": 46000,
+      "type": "card_title",
+      "data": {
+        "title": "IA : Augmenter, Pas Remplacer"
+      }
+    },
+    {
+      "timestampMs": 48000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/human_robot_collaboration.png",
+        "title": "Collaboration humain-IA"
+      }
+    },
+    {
+      "timestampMs": 52000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/creativity_innovation_icons.png",
+        "title": "Créativité et innovation augmentées"
+      }
+    },
+    {
+      "timestampMs": 60000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/human_ai_fusion.png",
+        "title": "Fusion intelligence humaine et artificielle"
+      }
+    },
+    {
+      "timestampMs": 67000,
+      "type": "card_title",
+      "data": {
+        "title": "Agissez Maintenant !"
+      }
+    },
+    {
+      "timestampMs": 69000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/sculpting_new_world.png",
+        "title": "Mains sculptant un globe lumineux"
+      }
+    },
+    {
+      "timestampMs": 75000,
+      "type": "image_pop",
+      "data": {
+        "imageSrc": "https://example.com/path_to_horizon.png",
+        "title": "Chemin vers un avenir prometteur"
+      }
+    }
+  ],
+  "durationInFrames": 2106,
+  "fps": 30
+}
